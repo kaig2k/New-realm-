@@ -152,12 +152,11 @@ m('blood_hound', ["......HH..", "H....HHEHH", "HH..HHHHHN", ".HHHHZZHH.", ".HHHH
   {'H': 0x9a1a24, 'N': 0x101010, 'E': 0xffe040})
 m('crab', ["RR.....RR", "RRR...RRR", ".R.E.E.R.", ".RRRRRRR.", "RRRRRRRRR", ".RrrrrrR.", "R.R...R.R"],
   {'R': 0xd8402a, 'r': 0x8a2014, 'E': 0x101010})
-m('scorpion', [".TTT......", "T...T.....", "T....Z....", "TT........", ".TTTTTTCC.", "TTTTTTTTEC", ".T.T.T.CC."],
-  {'T': 0xc0702a, 'C': 0xa0501a, 'E': 0x101010})
-m('temple_scorpion', ["..TTT......", ".T...T.....", ".T....Z....", ".TT........", "..TTTTTTTCC", ".TTTTTTTTEC",
-                      "TTTTTTTTCC.", ".T.T.T.T..."],
-  {'T': 0xd0a030, 'C': 0xa07a20, 'E': 0xe03040})
-m('snake', ["....NNN.", "...NNNEN", "...NN..T", "NN..NN..", ".NZNZN..", "..NN...."],
+m('scorpion', ["...TTT.....", "..T...T....", "..T....Z...", "..TT.......", "...TTTTTCC.", "..TTTTTTTEC", "...TTTTTCC.", "..L.L.L...."],
+  {'T': 0xc0702a, 'C': 0xa0501a, 'L': 0x6a3a10, 'E': 0x101010})
+m('temple_scorpion', ["...TTT.....", "..T...T....", "..T....Z...", "..TT.......", "...TTTTTCC.", "..TTTTTTTEC", "...TTTTTCC.", "..L.L.L...."],
+  {'T': 0xd0a030, 'C': 0x2a2a34, 'L': 0x6a5010, 'E': 0xe03040})
+m('snake', ["....NNN.", "...NNENT", "...NN...", ".NNNN...", "NZNNZNN.", ".NNNNN.."],
   {'N': 0xb09a30, 'T': 0xe03040, 'E': 0x101010})
 m('great_snake', ["......NNN..", ".....NNENN.", ".....NNNNNT", "..NNN.NN...", ".NNZNNNN...", "NN..NNZNN..", "NZ.....NNN.",
                   "NNN..NNNZN.", ".NNNNNN...."],
@@ -168,9 +167,9 @@ m('spiderling', ["K.KKK.K", ".KKKKE.", "KKKKKKK", ".KKKKK.", "K.K.K.K"], {'K': 0
 m('spider_queen', ["....Z.Z.Z..", "K...ZZZZZ..", ".K.KKKKKK.K", "..KKEKKEKK.", "KKKKKKKKKKK", "..KKKRKKK..", ".K.KRRRKK.K",
                    "K..KKRKKK..", "..K.....K.."],
   {'K': 0x4a2a5a, 'R': 0xe03040, 'E': 0xffe040})
-m('cloud_serpent', [".......Z.Z.", "......CCCC.", "......CECCW", "..CCC.CCC..", ".CCCCCCC...", "CC..CCC....", "C.....CCC..",
-                    "CC......CC."],
-  {'C': 0x7ab8f0, 'W': 0xf0f0ff, 'E': 0xffe040})
+m('cloud_serpent', [".......Z.Z.", "......MCCC.", ".....MCECCW", "..CC.MCC...", ".CCCCCC....", "CC..CCC....",
+                    ".....CCC.CC", "......CCCC."],
+  {'C': 0x7ab8f0, 'M': 0xf0f0ff, 'W': 0xf0f0ff, 'E': 0xffe040})
 m('kraken_tentacle', ["....PP.", "...PP.P", "...PP..", "..PP...", "..PP...", "..PPP..", "...PP..", "..PPP..", ".WWPPWW",
                       "WWWWWWW"],
   {'P': 0xc04a8a, 'W': 0xa8e0f0})
@@ -202,6 +201,23 @@ m('thunder_golem', ["...RRRRR...", "..RRRRRRR..", "..RRERERR..", "RRRRRRRRRRR", 
 m('ent', ["..LLLLLL..", ".LLLLLLLL.", "LLLLLLLLLL", ".LLLLLLLL.", "...TTTT...", "..TETTET..", "..TTmmTT..", "T.TTTTTT.T",
           "TTTTTTTTTT", "..TTTTTT..", ".TT.TT.TT."],
   {'L': 0x3a8a3a, 'T': 0x6a4a2a, 'm': 0x2a1a0a, 'E': 0xffe040})
+
+# ------------------------------------------------------------------ dungeon and seasonal minions
+m('mimic', [".CCCCCCC.", "CCCCCCCCC", "ZEZZZZZEZ", "WmWmWmWmW", "mmmTTmmmm", "WmWmWmWmW", "ZCCCZCCCZ", "CCCCCCCCC"],
+  {'C': 0x9a3a1a, 'm': 0x1a0a0a, 'T': 0xe04060, 'W': 0xf0f0e0, 'E': 0xff3030})
+m('ice_wolf', ["..I.I.H.H.", "H.IIIIHHHH", "HH.HHHHEHN", ".HHHHHHHH.", ".HHHHHHH..", ".HH.HH.HH.", ".H..H..H.."],
+  {'H': 0xc8e0f0, 'I': 0x80d0ff, 'N': 0x2a3a5a, 'E': 0x40a0ff})
+m('gore_spawn', ["H......H", ".HRRRRH.", "RRERRERR", "RRRmmRRR", "RRRRRRRR", ".RR..RR.", "KK....KK"],
+  {'H': 0xf0e0c0, 'R': 0x9a1a24, 'm': 0x3a0a0a, 'K': 0x2a1a1a, 'E': 0xffe040})
+m('jack_lantern', ["....LL...", "...L.....", ".OOOOOOO.", "OOGOOOGOO", "OGGOOOGGO", "OOOOGOOOO", "OGOGOGOGO", ".OOOOOOO."],
+  {'O': 0xe07a20, 'G': 0xffe040, 'L': 0x3a7a2a})
+m('snowling', ["..KKKK..", ".KKZZKK.", "..WWWW..", ".WEWWEW.", ".WWWWOO.", "RRRRRRR.", "WWWWWWWR", "WWWWWWW.", ".WWWWW.."],
+  {'W': 0xeef4ff, 'K': 0x2a2a34, 'R': 0xc02a2a, 'O': 0xf08030, 'E': 0x101010})
+m('abyss_spawn', ["..VVVV..", ".VVVVVV.", "VVIIIIVV", "VVIEEIVV", "VVIIIIVV", ".VVVVVV.", "V.V..V.V", "V..VV..V"],
+  {'V': 0x3a1a5a, 'I': 0xc040ff, 'E': 0x101010})
+m('drowned_soul', ["..GGGG..", ".GGGGGG.", "GGEGGEGG", "GGGGGGGG", "GLGmmGLG", "GGGGGGGG", "GLGGGLGG", "G.GG.GG.", "...G..G."],
+  {'G': 0x7ad8c0, 'L': 0x2a8a4a, 'm': 0x2a5a5a, 'E': 0x0a3a3a})
+m('glimmer_mote', ["..Z..", ".ZWZ.", "ZWWWZ", ".ZWZ.", "..Z.."], {'W': 0xfff8d0})
 
 NAMES = sorted(D)
 TONES = '0123456789!#$%&*+-:;<=>?@^~'

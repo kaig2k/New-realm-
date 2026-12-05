@@ -107,6 +107,8 @@ def rle(row):
     return ''.join(out)
 
 
+# the gilded monsters go last, over any boss's own drawing of its spawn (gilded_monsters.py)
+out += [(n,) + gilded_monsters.build(n) + (gilded_monsters.SCALE,) for n in gilded_monsters.NAMES]
 # a later design of the same name replaces an earlier one (Nerezza's own art over her old drawing)
 latest = {}
 for i, d in enumerate(out):

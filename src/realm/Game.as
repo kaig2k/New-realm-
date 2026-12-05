@@ -1839,7 +1839,7 @@ package realm {
 				netT = 0.5;
 				var sn:ServerNet = net as ServerNet;
 				netTf.htmlText = !sn ? "" : !net.online ? "<font color='#ff8080'>Offline - reconnecting...</font>"
-					: "Online  " + net.players.length + " here" + (sn.latency >= 0 ? "  " + sn.latency + " ms" : "") + (sync.isHost && world.key != "nexus" ? "  (host)" : "");
+					: "Online  " + (net.players.length + 1) + " here" + (sn.latency >= 0 ? "  " + sn.latency + " ms" : "") + (sync.isHost && world.key != "nexus" ? "  (host)" : "");
 			}
 			updateNexus(dt);
 			updateTraps(dt);

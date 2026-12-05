@@ -219,6 +219,40 @@ m('drowned_soul', ["..GGGG..", ".GGGGGG.", "GGEGGEGG", "GGGGGGGG", "GLGmmGLG", "
   {'G': 0x7ad8c0, 'L': 0x2a8a4a, 'm': 0x2a5a5a, 'E': 0x0a3a3a})
 m('glimmer_mote', ["..Z..", ".ZWZ.", "ZWWWZ", ".ZWZ.", "..Z.."], {'W': 0xfff8d0})
 
+# ------------------------------------------------------------------ pets (a size smaller than a hero; each species, then
+# its two adult forms)
+m('pet_pup', ["......D.D", "D.....DDD", ".DDDDDDEN", ".DDDDZDD.", ".DDDDDD..", ".D.D.D.D."],
+  {'D': 0xc8964a, 'N': 0x2a1a10, 'E': 0x101010})
+m('pet_pup_a', ["......D.D", "D....DDDD", "DD.MMDDEN", ".DMMMZDD.", ".DMMMDDD.", ".D.D.D.D."],
+  {'D': 0xd8a85a, 'M': 0x5a7ab0, 'N': 0x2a1a10, 'E': 0x101010})
+m('pet_pup_b', ["....D.D.D", "D...DDDD.", "DD..DDDEN", ".DDDDDDD.", "DDDDDDD..", ".D.D.D.D."],
+  {'D': 0x34303e, 'N': 0x101010, 'E': 0xff3030})
+m('pet_slime', ["..GG..", ".GGGG.", "GWGGWG", "GEGGEG", "GGGGGG", ".GGGG."], {'G': 0x4a8ae0, 'W': 0xf0f8ff, 'E': 0x101010})
+m('pet_slime_a', ["Z.Z.Z.", "ZZZZZ.", ".GGGG.", "GWGGWG", "GEGGEG", "GGGGGG", ".GGGG."],
+  {'G': 0xe060a0, 'W': 0xfff0f8, 'E': 0x101010})
+m('pet_slime_b', [".G..G.", "..GG..", ".GGGG.", "GWGGWG", "GEGGEG", "GGGGGG", "G.GG.G"], {'G': 0x60c030, 'W': 0xf0fff0, 'E': 0x101010})
+m('pet_owl', ["O....O", ".OOOO.", "OYEYEO", "OOKKOO", "OFFFFO", ".FFFF.", "..Z.Z."],
+  {'O': 0x7a5a3a, 'Y': 0xf0d060, 'K': 0xe08a20, 'F': 0xd8c098, 'E': 0x101010})
+m('pet_owl_a', ["OZ..ZO", ".OOOO.", "OYEYEO", "OOKKOO", "OFFFFO", ".FFFF.", "..Z.Z."],
+  {'O': 0xeef2fa, 'Y': 0x80c8ff, 'K': 0xe0b040, 'F': 0xc8d0e0, 'E': 0x101010})
+m('pet_owl_b', ["OO..OO", ".OOOO.", "OYEYEO", "OOKKOO", "OFFFFO", ".FFFF.", "..Z.Z."],
+  {'O': 0x2a2434, 'Y': 0xff4030, 'K': 0x8a6a3a, 'F': 0x5a4a6a, 'E': 0x101010})
+m('pet_drake', ["......RR.", "W.....RER", "WW..RRRR.", ".WRRRRR..", "RRRRRRR..", ".R.R.R..."],
+  {'R': 0xd8582a, 'W': 0xf0a040, 'E': 0xffe040})
+m('pet_drake_a', [".....Z.Z.", "W.....RRR", "WW...RRER", ".WWRRRRR.", "RRRRRRR..", ".R.R.R..."],
+  {'R': 0xc0302a, 'W': 0xffb040, 'E': 0xffe040})
+m('pet_drake_b', ["....R.RR.", "W..R..RER", "WW.RRRRR.", ".WRRRRR..", "RRRRRRR..", ".R.R.R..."],
+  {'R': 0x3a2a4a, 'W': 0x7a4ab0, 'E': 0xc070ff})
+m('pet_wisp', ["..C..", ".CCC.", "CCCCC", "CECEC", "CCCCC", ".CCC.", "..C.."], {'C': 0x50c0f0, 'E': 0x0a2a4a})
+m('pet_wisp_a', ["Z.C.Z", ".CCC.", "CCCCC", "CECEC", "CCCCC", ".CCC.", "..C.."], {'C': 0xa050e0, 'E': 0x1a0a2a})
+m('pet_wisp_b', [".C.C.", "CCCCC", "CCZCC", "CECEC", "CCCCC", ".CCC.", "..C.."], {'C': 0x3a70e0, 'E': 0x0a0a2a})
+m('pet_golem', ["..RRR..", ".RERER.", "RRRRRRR", "R.RGR.R", "R.RRR.R", "..R.R..", ".RR.RR."],
+  {'R': 0x8a8a7a, 'G': 0x60e0ff, 'E': 0x60e0ff})
+m('pet_golem_a', ["...C...", "..RRR..", ".RERER.", "RRRRRRR", "R.RCR.R", "R.RRR.R", "..R.R..", ".RR.RR."],
+  {'R': 0x9ab8d8, 'C': 0x80f0ff, 'E': 0x2a4a8a})
+m('pet_golem_b', [".L..L..", "..RRR..", ".RERER.", "LRRRRRL", "R.RLR.R", "R.RRR.R", "..R.R..", ".RR.RR."],
+  {'R': 0x6a6a4a, 'L': 0x4a9a3a, 'E': 0xffe040})
+
 NAMES = sorted(D)
 TONES = '0123456789!#$%&*+-:;<=>?@^~'
 

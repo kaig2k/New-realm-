@@ -253,6 +253,14 @@ m('pet_golem_a', ["...C...", "..RRR..", ".RERER.", "RRRRRRR", "R.RCR.R", "R.RRR.
 m('pet_golem_b', [".L..L..", "..RRR..", ".RERER.", "LRRRRRL", "R.RLR.R", "R.RRR.R", "..R.R..", ".RR.RR."],
   {'R': 0x6a6a4a, 'L': 0x4a9a3a, 'E': 0xffe040})
 
+# ------------------------------------------------------------------ the Nexus's keepers (a hero's size)
+m('merchant', ["...HH...", "..HHHH..", ".HHHHHH.", ".HSESEH.", "HHHZZHHS", ".HHHHHZZ", ".HHHHHZZ", ".HHHHHH.", "..B..B.."],
+  {'H': 0x2a7a4a, 'E': 0x101010, 'S': 1, 'B': 0x2a1a10})
+m('keysmith', ["..KKKK..", ".KKKKKK.", "..SESE.Z", "..SSSS.Z", "AAAAAASZ", ".AMMMMAZ", ".AMMMMZZ", "..B..B.."],
+  {'K': 0x2a4a8a, 'A': 0x3a5aa0, 'M': 0x8a5a2a, 'E': 0x101010, 'S': 1, 'B': 0x2a1a10})
+m('famekeeper', ["..Z.Z.Z..", "..ZZZZZ..", "..SESE...", "..SSSS.QQ", "OOOYYOSQQ", ".OOYYOOQ.", ".OOOOOO..", "..B..B..."],
+  {'O': 0xd06010, 'Y': 0xf0e8d8, 'Q': 0xffe070, 'E': 0x101010, 'S': 1, 'B': 0x2a1a10})
+
 NAMES = sorted(D)
 TONES = '0123456789!#$%&*+-:;<=>?@^~'
 

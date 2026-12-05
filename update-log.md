@@ -3,6 +3,7 @@
 • No more bright flash or glow when they attack: they crouch, then lunge
 • Pets too: every species and both of its adult forms, gilded to match your hero
 • The Nexus's Merchant, Keysmith and Fame Keeper are redrawn to match
+• Nine minions that used to borrow another monster's look now have their own: Tidespawn, Gear Drone, Void Wisp, Storm Wisp, Cinder Imp, Ash Fiend, Blood Acolyte, Crypt Archer and Crown Knight
 
 **🛠️ Fix:** enemies no longer flash bright just before they shoot
 

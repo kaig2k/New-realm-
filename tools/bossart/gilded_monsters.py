@@ -261,6 +261,31 @@ m('keysmith', ["..KKKK..", ".KKKKKK.", "..SESE.Z", "..SSSS.Z", "AAAAAASZ", ".AMM
 m('famekeeper', ["..Z.Z.Z..", "..ZZZZZ..", "..SESE...", "..SSSS.QQ", "OOOYYOSQQ", ".OOYYOOQ.", ".OOOOOO..", "..B..B..."],
   {'O': 0xd06010, 'Y': 0xf0e8d8, 'Q': 0xffe070, 'E': 0x101010, 'S': 1, 'B': 0x2a1a10})
 
+# ------------------------------------------------------------------ minions that used to borrow another's drawing
+m('tide_spawn', ["..WW....", ".WWWW.W.", "..TTTTW.", ".TTTTTT.", "TTETTETT", "TTTTTTTT", "TTTmmTTT", ".T.TT.T."],
+  {'T': 0x3a8ad0, 'W': 0xe0f8ff, 'm': 0x1a4a7a, 'E': 0x0a2a4a})
+m('gear_drone', ["...ZZ...", ".Z.ZZ.Z.", "..GGGG..", "ZGGEEGGZ", "ZGGEEGGZ", "..GGGG..", ".Z.ZZ.Z.", "...ZZ..."],
+  {'G': 0x8a7050, 'E': 0x60e0ff})
+m('void_wisp', ["...V...", "..VVV.V", ".VVVVV.", "VVEVEVV", "VVVVVVV", ".VVVVV.", "..VVV..", "...V..."],
+  {'V': 0xa030e0, 'E': 0xfff0ff})
+m('storm_wisp', ["..CCC..", ".CCCCC.", "CCECECC", "CCCCCCC", ".CYCYC.", "..Y.Y..", ".Y...Y."],
+  {'C': 0xc8d0e0, 'Y': 0xfff060, 'E': 0x2a2a5a})
+m('cinder_imp', ["..F..F..Z", "..RRRR.ZZ", "W.RERE..L", "WWRRRRWRL", "W.RRRR..L", "..RFFR...", "..R..R...", ".RR..RR.."],
+  {'R': 0xff7020, 'F': 0xffd040, 'W': 0x8a2a10, 'L': 0x5a3a1a, 'E': 0x2a0a00})
+m('ash_fiend', ["H.......H", ".H.RRR.H.", "..RRRRR..", "W.RERER.W", "WWRRRRRWW", "W.RCRCR.W", "..RRCRR..", "..R...R..",
+                ".KK...KK."],
+  {'H': 0x2a2a2a, 'R': 0x5a5050, 'C': 0xff6020, 'W': 0x3a2a2a, 'K': 0x1a1a1a, 'E': 0xff6020})
+m('blood_acolyte', ["...RR....", "..RRRR...", ".RRRRRR..", ".RWEWER..", ".RRWWRR.Z", "RRRZZRRSQ", ".RRZZRR..", ".RRRRRR..",
+                    "RRRRRRRR.", ".BB..BB.."],
+  {'R': 0x3a1a2a, 'W': 0xf0e8d8, 'Q': 0xd02030, 'E': 0xff4040, 'S': 1, 'B': 0x1a1010})
+m('crypt_archer', ["..HHHH..L", ".HHHHHH.L", ".HWEWEH.L", "..WkWkW.L", "...WW...L", "WWWWWWWWL", "..WkWkW.L", "...WWW..L",
+                   "..W..W...", ".WW..WW.."],
+  {'H': 0x2a4a3a, 'W': 0xe8e0c8, 'k': 0x3a3428, 'L': 0x8a5a2a, 'E': 0x60ff80})
+m('crown_knight', ["..ZRRZ..A", "..HHHH.AA", ".HHHHHH.L", ".HEhEhH.L", "ZTTZZTTSL", ".TTZZTT.L", ".TTTTTT.L", ".GG..GG..",
+                   ".BB..BB.."],
+  {'R': 0x9aff7a, 'H': 0xc8e0c0, 'h': 0x6a8a6a, 'T': 0x3a8a3a, 'G': 0x8aa08a, 'A': 0xc0e8c0, 'L': 0x5a6a4a,
+   'E': 0x9aff7a, 'S': 1, 'B': 0x2a3a2a})
+
 NAMES = sorted(D)
 TONES = '0123456789!#$%&*+-:;<=>?@^~'
 

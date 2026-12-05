@@ -1866,11 +1866,11 @@ class Bosses {
 			Bosses.mob("star_pylon", Bosses.o(Bosses.o({}, still), {name: "Star Pylon", spr: "star_pylon", hp: 4000, def: 22, col: 0xffd060, ward: true,
 				attacks: [Bosses.ring(8, 22, 5, 80, 1.6, 0xffd060, {shape: "star"}), Bosses.aim(2, 14, 9, 70, 1.2, 0xfff0a0)]}));
 			
-			Bosses.mob("cinder_imp", {name: "Cinder Imp", spr: "imp", hp: 2600, def: 18, spd: 4.2, xp: 140, col: 0xff7020, ai: "orbit", keep: 4,
+			Bosses.mob("cinder_imp", {name: "Cinder Imp", spr: "cinder_imp", hp: 2600, def: 18, spd: 4.2, xp: 140, col: 0xff7020, ai: "orbit", keep: 4,
 				attacks: [Bosses.aim(3, 24, 9, 85, 0.8, 0xff7020, {shape: "fire"})]});
-			Bosses.mob("ash_fiend", {name: "Ash Fiend", spr: "lesser_demon", hp: 4200, def: 24, spd: 2.2, xp: 180, col: 0xff5010, keep: 2,
+			Bosses.mob("ash_fiend", {name: "Ash Fiend", spr: "ash_fiend", hp: 4200, def: 24, spd: 2.2, xp: 180, col: 0xff5010, keep: 2,
 				attacks: [Bosses.ring(10, 0, 5, 90, 1.6, 0xff5010, {shape: "fire"}), Bosses.aim(1, 0, 7, 110, 1.2, 0xffb040, {motion: "home", shape: "fire"})]});
-			Bosses.mob("crypt_archer", {name: "Crypt Archer", spr: "skeleton", hp: 2600, def: 18, spd: 2.6, xp: 140, col: 0xe8e0c8, ai: "orbit", keep: 6,
+			Bosses.mob("crypt_archer", {name: "Crypt Archer", spr: "crypt_archer", hp: 2600, def: 18, spd: 2.6, xp: 140, col: 0xe8e0c8, ai: "orbit", keep: 6,
 				attacks: [Bosses.aim(3, 12, 11, 95, 1.0, 0xe8e0c8, {shape: "spike"}), Bosses.aim(1, 0, 12, 120, 2.2, 0xff4060, {shape: "spike", eff: "bleeding"})]});
 			Bosses.mob("comet_wisp", {name: "Comet Wisp", spr: "glimmer_mote", hp: 2200, def: 16, spd: 4.5, xp: 140, col: 0xffe080, ai: "orbit", keep: 4,
 				attacks: [Bosses.aim(1, 0, 8, 90, 0.9, 0xffe080, {motion: "home", shape: "star"}), Bosses.ring(8, 0, 5, 70, 2.4, 0xfff0a0, {shape: "star"})]});
@@ -1879,13 +1879,13 @@ class Bosses {
 			for (var id in Bosses.SETPIECES) Data.ENEMIES[id].setpiece = Bosses.SETPIECES[id];
 		}
 	static minions() {
-			Bosses.mob("gear_drone", {name: "Gear Drone", spr: "cubelet", hp: 900, def: 12, spd: 3, xp: 60, col: 0xc0a060, keep: 3,
+			Bosses.mob("gear_drone", {name: "Gear Drone", spr: "gear_drone", hp: 900, def: 12, spd: 3, xp: 60, col: 0xc0a060, keep: 3,
 				attacks: [Bosses.aim(3, 30, 8, 60, 1.2, 0xffd060, {shape: "star"})]});
-			Bosses.mob("tide_spawn", {name: "Tidespawn", spr: "slime", hp: 1100, def: 10, spd: 2.2, xp: 60, col: 0x40a0ff,
+			Bosses.mob("tide_spawn", {name: "Tidespawn", spr: "tide_spawn", hp: 1100, def: 10, spd: 2.2, xp: 60, col: 0x40a0ff,
 				attacks: [Bosses.ring(8, 22, 4.5, 55, 1.6, 0x60c0ff)]});
-			Bosses.mob("void_wisp", {name: "Void Wisp", spr: "shade", hp: 800, def: 8, spd: 3.4, xp: 60, col: 0xc040ff, ai: "orbit", keep: 4,
+			Bosses.mob("void_wisp", {name: "Void Wisp", spr: "void_wisp", hp: 800, def: 8, spd: 3.4, xp: 60, col: 0xc040ff, ai: "orbit", keep: 4,
 				attacks: [Bosses.aim(1, 0, 9, 70, 0.9, 0xff40ff, {motion: "home"})]});
-			Bosses.mob("blood_acolyte", {name: "Blood Acolyte", spr: "imp", hp: 1400, def: 10, spd: 2.6, xp: 80, col: 0xd02030,
+			Bosses.mob("blood_acolyte", {name: "Blood Acolyte", spr: "blood_acolyte", hp: 1400, def: 10, spd: 2.6, xp: 80, col: 0xd02030,
 				attacks: [Bosses.aim(3, 24, 8, 70, 1.1, 0xff3040, {eff: "bleeding"})]});
 			
 			Bosses.mob("crate", {name: "Crate", spr: "crate", hp: 260, def: 0, spd: 0, xp: 4, col: 0xa0703a, ai: "still", aggro: 0, range: 0, r: 0.45, attacks: [], crate: true});
@@ -1907,7 +1907,7 @@ class Bosses {
 				attacks: [Bosses.ring(12, 15, 5, 90, 1.9, 0xffff60, {eff: "slowed"}), Bosses.aim(1, 0, 13, 110, 1.4, 0xffffff, {shape: "blade"})]});
 			Bosses.mob("cloud_serpent", {name: "Cloud Serpent", spr: "cloud_serpent", hp: 3000, def: 14, spd: 2.8, xp: 150, col: 0xd0f0ff, ai: "orbit", keep: 4,
 				attacks: [Bosses.spiral(2, 40, 6.5, 80, 0.22, 0xe8f4ff), Bosses.aim(3, 40, 7, 80, 1.6, 0x40c0ff)]});
-			Bosses.mob("storm_wisp", {name: "Storm Wisp", spr: "sprite", hp: 1000, def: 8, spd: 3.6, xp: 70, col: 0xffff60, ai: "orbit", keep: 3.5,
+			Bosses.mob("storm_wisp", {name: "Storm Wisp", spr: "storm_wisp", hp: 1000, def: 8, spd: 3.6, xp: 70, col: 0xffff60, ai: "orbit", keep: 3.5,
 				attacks: [Bosses.spiral(2, 30, 7, 60, 0.35, 0xffff80)]});
 		}
 	static lowDungeons() {
@@ -2648,7 +2648,7 @@ class Bosses {
 					attacks: [Bosses.aim(1, 0, 8, 120, 2.0, 0x9aff7a, {r: 0.4, life: 1.0, dash: 0.5, dashSpd: 12, wind: 0.55, name: "regicide lunge"}),
 						Bosses.flower(24, 10, 6, 80, 0.9, 0x6aff4a), Bosses.rain(5, 5, 110, 2.2, 0x9aff7a, {burst: 8, eff: "bleeding"})]})
 			]});
-			Bosses.mob("crown_knight", {name: "Crown Knight", spr: "royal_guard", hp: 16000, def: 28, spd: 1.8, xp: 900, r: 0.6, keep: 2, aggro: 14, range: 11, col: 0x9aff7a, lairShield: true,
+			Bosses.mob("crown_knight", {name: "Crown Knight", spr: "crown_knight", hp: 16000, def: 28, spd: 1.8, xp: 900, r: 0.6, keep: 2, aggro: 14, range: 11, col: 0x9aff7a, lairShield: true,
 				attacks: [Bosses.aim(3, 30, 9, 75, 1.2, 0xe8e0c8, {shape: "blade"}), Bosses.nova(2.4, 1.0, 100, 3.0, 0x9aff7a, {burst: 8})]});
 
 			

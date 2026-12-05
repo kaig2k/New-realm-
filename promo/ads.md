@@ -63,5 +63,5 @@ Record real gameplay for it. To set fights up as an admin: `/maxhero`, `/gear`, 
 
 ## Tips
 
-- The website's promo images still show the old look: fresh screenshots from the real game make every ad land better.
+- The promo images (`promo/*.png`) show the gilded heroes and monsters (December). Rebuild them with `python3 tools/promo/cards.py`.
 - A bare IP with `:2050` looks untrustworthy on some sites; a cheap domain (about $10 a year) helps (DEPLOY.md, section 5).

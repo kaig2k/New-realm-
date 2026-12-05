@@ -153,7 +153,83 @@ def collage(path, names, head, sub):
         bg.alpha_composite(f, (40 + (i % 2) * (cw + 40), 250 + (i // 2) * (chh + 20)))
     bg.convert('RGB').save(OUT + path, quality=95)
 
+
+def hero_sprites():
+    """The eleven gilded heroes (idle) and their Beast Masks, as images (tools/bossart/heroes_gilded.py)."""
+    import re
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'bossart'))
+    import heroes_gilded
+    hp = heroes_gilded.hp
+    dsrc = open(os.path.join(os.path.dirname(__file__), '..', '..', 'src', 'realm', 'Data.as')).read()
+    out = []
+    for cls, (frames, tones, pal) in hp.build().items():
+        p = hp.palette(pal, tones)
+        mask = None
+        m = re.search(r'\{id: "[^"]*", name: "([^"]*)", cost: \d+, head: \[([^\]]*)\], pal: \{([^}]*)\}\}', dsrc[dsrc.index('\t\t\t' + cls + ': [{id'):])
+        if m:
+            over = {k: int(v, 16) for k, v in re.findall(r'"?([\w@#%&])"?: 0x([0-9a-fA-F]{6})', m.group(3))}
+            f0 = list(frames[0])
+            for y, row in enumerate(re.findall(r'"([^"]*)"', m.group(2))):
+                f0[y] = ''.join(f0[y][x] if c == '_' else c for x, c in enumerate(row))
+            mask = (m.group(1), sprite(f0, hp.palette(pal, tones, over)))
+        out.append((cls, sprite(frames[0], p), mask))
+    return out
+
+
+def sprite(rows, pal, k=1):
+    """A sprite drawn as the game draws it: its pixels, then a 1-pixel black outline."""
+    w, h = len(rows[0]), len(rows)
+    im = Image.new('RGBA', (w + 2, h + 2), (0, 0, 0, 0))
+    px = im.load()
+    for y, r in enumerate(rows):
+        for x, ch in enumerate(r):
+            if ch != '.' and ch in pal:
+                c = pal[ch]; px[x + 1, y + 1] = ((c >> 16) & 255, (c >> 8) & 255, c & 255, 255)
+    out = im.copy(); op = out.load()
+    for y in range(im.height):
+        for x in range(im.width):
+            if px[x, y][3]: continue
+            if any(0 <= x + dx < im.width and 0 <= y + dy < im.height and px[x + dx, y + dy][3] for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+                op[x, y] = (0, 0, 0, 255)
+    return out
+
+
+def classes_card(path):
+    bg = background()
+    d = ImageDraw.Draw(bg)
+    lg = logo(266)
+    bg.alpha_composite(lg, (60, 40))
+    shadowed(d, (420, 60), '11 classes. 3 found only here.', font(FB, 76), GOLD, off=4)
+    d.text((424, 160), 'Bard, Alchemist and Chronomancer join the classic eight. Each has three abilities to choose from.',
+           font=font(FS, 34), fill=CREAM)
+    heroes = hero_sprites()
+    fn = font(FB, 30)
+    cw, top = (W - 80) // 6, 270
+    for i, (cls, im, mask) in enumerate(heroes):
+        x, y = 40 + (i % 6) * cw, top + (i // 6) * 330
+        big = im.resize((im.width * 18, im.height * 18), Image.NEAREST)
+        bg.alpha_composite(big, (x + (cw - big.width) // 2, y))
+        name = cls.capitalize()
+        d.text((x + (cw - d.textlength(name, font=fn)) // 2, y + big.height + 8), name, font=fn, fill=CREAM)
+    # the masks: the last cell
+    x, y = 40 + 5 * cw, top + 330
+    d.text((x + 10, y + 10), 'Beast Masks', font=font(FB, 34), fill=GOLD)
+    d.text((x + 10, y + 52), 'a skin for every class', font=font(FS, 26), fill=MUTED)
+    for j, (cls, im, mask) in enumerate([h for h in heroes if h[2]][:6]):
+        mi = mask[1].resize((mask[1].width * 8, mask[1].height * 8), Image.NEAREST)
+        bg.alpha_composite(mi, (x + 6 + (j % 3) * 98, y + 96 + (j // 3) * 92))
+    bullets = ['Ironman and Hardcore modes for more luck', 'Skill trees, pets, skins and dyes', 'Godly sets, uniques and Starforged gear']
+    yb = H - 120
+    xb = 60
+    for b in bullets:
+        d.ellipse((xb, yb + 16, xb + 14, yb + 30), fill=GOLD)
+        d.text((xb + 26, yb + 4), b, font=font(FS, 32), fill=MUTED)
+        xb += d.textlength(b, font=font(FS, 32)) + 90
+    bg.convert('RGB').save(OUT + path, quality=95)
+
+
 def run_all():
+    classes_card('eldmere_classes.png')
     roster_card('eldmere_bosses.png')
     hero_card('eldmere_hero.png', shot('fight_titan_0.png', (0, 0, 1100, 619)), 'Dodge. Loot. Survive.',
               'A bullet-hell MMO inspired by Realm of the Mad God: 80+ hand-drawn bosses, raids, guilds and monthly seasons.')

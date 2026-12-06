@@ -6725,6 +6725,13 @@ Data.DYE_KEYS = {
 			bard: ["V", "v"], alchemist: ["A", "a"], chronomancer: ["T", "t"]
 		};
 Data.NEWS = [
+			{id: "2026-12-gilded", title: "The Gilded Heroes",
+				lines: ["<b>Every class redrawn</b>: deep jewel colours, gold trim, and a hat or helm that tells you the class at a glance. Your skins and dyes still fit.",
+					"<b>Beast Masks</b>: a new skin for every class (Owl, Fox, Wolf, Stag, Cat, Bear, Raven, Lynx, Songbird, Toad and Moth), 1200 fame each in the Fame Store. They take dyes too.",
+					"<b>Every regular monster redrawn</b> to match, on your hero's own chunky pixel: the realm's monsters, the dungeon and seasonal minions, and nine minions that used to borrow another's look now have their own.",
+					"<b>No more flash when monsters shoot</b>: they crouch, then lunge.",
+					"<b>Pets</b> (every species and both adult forms) and the <b>Nexus's keepers</b> are gilded too.",
+					"Found a bug? Type <b>/bug</b> and what happened in chat."]},
 			{id: "2026-11-realm-makeover", title: "The realm's makeover",
 				lines: ["<b>The realm has a new look</b>, so its monsters and bosses belong in it: the ground is drawn at twice the detail in calmer, natural colours.",
 					"Grass, forest floor, dry highlands, sand and the Godlands' cracked rock each have their own texture, and where they meet the border wanders like a real one instead of a square grid.",

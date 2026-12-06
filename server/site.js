@@ -35,7 +35,7 @@ function bosses() {
 const FEATURES = [
   ['%BOSSES% hand-drawn bosses', 'Each with its own attacks, phases, arena and loot. Some you only beat by using the room: light, cover, a way round a shield.'],
   ['Realm events that reshape the world', 'Up to three bosses rise at once, each turning the land around it into its arena.'],
-  ['11 classes', 'Including the Bard, Alchemist and Chronomancer, found only in Eldmere.'],
+  ['11 classes', 'Including the Bard, Alchemist and Chronomancer, found only in Eldmere. Dress them in skins, dyes and Beast Masks.'],
   ['Guild Halls', 'Your guild\'s own hall: a shared bank, weekly goals, and banners you design yourselves.'],
   ['Monthly seasons', 'A ladder every month, with titles and dyes for the top ten.'],
   ['Ironman and Hardcore', 'No trading, more luck. Hardcore makes you climb the gear tiers one at a time.'],
